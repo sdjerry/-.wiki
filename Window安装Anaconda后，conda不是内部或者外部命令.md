@@ -13,4 +13,5 @@ path
 conda list
 
 其实就是需要添加;xxx\Anaconda3和xxx\Anaconda3\Scripts两个才行。
-另外也在  打开anaconda自带的 anaconda prompt![anaconda prompt](C:\Users\Administrator\Desktop\anaconda prompt.jpg)
+另外也在  打开anaconda自带的 anaconda prompt![anaconda prompt](C:\Users\Administrator\Desktop\anaconda prompt.png)
+anaconda控制台来更新或者安装管理。
